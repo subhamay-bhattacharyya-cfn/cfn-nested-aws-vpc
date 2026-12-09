@@ -1,10 +1,10 @@
 # CloudFormation Nested Stack Template : VPC with Internet Gateway
 
 <!-- Row 1: Status - Most Important -->
-[![Release](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-vpc/actions/workflows/release.yaml/badge.svg)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-vpc)&nbsp;[![GitHub Action](https://img.shields.io/badge/GitHub-Action-blue?logo=github)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-vpc)&nbsp;[![Issues](https://img.shields.io/github/issues/subhamay-bhattacharyya-cfn/cfn-nested-aws-vpc)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-vpc/issues)&nbsp;[![Last Commit](https://img.shields.io/github/last-commit/subhamay-bhattacharyya-cfn/cfn-nested-aws-vpc)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-vpc/commits)
+[![Release](https://img.shields.io/github/v/release/subhamay-bhattacharyya-cfn/cfn-nested-aws-vpc?label=Release)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-vpc/releases)&nbsp;[![Release Workflow](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-vpc/actions/workflows/ci.yaml/badge.svg)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-vpc/actions/workflows/ci.yaml)&nbsp;[![Issues](https://img.shields.io/github/issues/subhamay-bhattacharyya-cfn/cfn-nested-aws-vpc)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-vpc/issues)&nbsp;[![Last Commit](https://img.shields.io/github/last-commit/subhamay-bhattacharyya-cfn/cfn-nested-aws-vpc)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-vpc/commits)
 
 <!-- Row 2: Code Quality -->
-[![Top Language](https://img.shields.io/github/languages/top/subhamay-bhattacharyya-cfn/cfn-nested-aws-vpc)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-vpc)&nbsp;[![Commits](https://img.shields.io/github/commit-activity/t/subhamay-bhattacharyya-cfn/cfn-nested-aws-vpc)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-vpc/commits)
+[![Top Language](https://img.shields.io/badge/Languages-YAML-blue)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-vpc)&nbsp;[![Commits](https://img.shields.io/github/commit-activity/t/subhamay-bhattacharyya-cfn/cfn-nested-aws-vpc)](https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-vpc/commits)
 
 <!-- Row 3: Tech Stack -->
 [![CloudFormation](https://img.shields.io/badge/CloudFormation-IaC-orange?logo=amazonaws&logoColor=white)](https://aws.amazon.com/cloudformation/)&nbsp;[![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=anthropic&logoColor=white)](https://claude.ai/)
@@ -14,6 +14,8 @@
 
 <!-- Row 5: Custom Metrics -->
 [![Custom Endpoint](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/bsubhamay/47f336f3716a7d89eba6109c564fd442/raw/cfn-nested-aws-vpc.json)](https://gist.github.com/subhamay-bhattacharyya/47f336f3716a7d89eba6109c564fd442)
+
+---
 
 This repository contains a nested CloudFormation template that creates an Amazon VPC with DNS support and hostnames enabled, plus an optional Internet Gateway attached to the VPC.
 
